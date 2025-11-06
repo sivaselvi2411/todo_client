@@ -1,0 +1,16 @@
+.about{
+    display: flex;
+    padding: 25px;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: center;
+    height: 100vh;
+}
+
+.counter{
+    display: flex;
+    flex-direction:column;
+    justify-content:center ;
+    align-items: center;
+    gap: 50px;
+}

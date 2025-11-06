@@ -1,0 +1,15 @@
+.home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+.home h2{
+    color: chocolate;
+    font-size: xx-large;
+}
+.foodimg{
+    height: 400px;
+    width: 700px;
+}
